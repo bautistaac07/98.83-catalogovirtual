@@ -1383,6 +1383,11 @@ button {
 }
 
 .categoryLogo{width:24px;height:24px;flex:0 0 24px;object-fit:contain;border-radius:50%;background:#fff;padding:2px}.filter{display:inline-flex;align-items:center;gap:8px}.categoryAdminItem{display:grid;grid-template-columns:minmax(90px,.7fr) 58px minmax(180px,1.4fr) auto auto;align-items:center;gap:10px;padding:10px;border:1px solid var(--line);background:#fff}.categoryAdminPreview{width:50px;height:42px;object-fit:contain;background:#f4f8fa;border:1px solid var(--line)}.categoryAdminPreview.empty{display:grid;place-items:center;font-size:9px;color:var(--muted)}.categoryLogoFields{display:grid;grid-template-columns:1fr 1fr;gap:6px;min-width:0}.categoryLogoFields input{width:100%;min-width:0;padding:8px;border:1px solid var(--line)}@media(max-width:700px){.categoryLogo{width:20px;height:20px;flex-basis:20px}.categoryAdminItem{grid-template-columns:1fr 48px;gap:8px}.categoryAdminPreview{grid-column:2;grid-row:1}.categoryLogoFields{grid-column:1/-1;grid-template-columns:1fr}.categoryAdminItem button{width:100%}}
+
+/* Logos de marca más visibles en los filtros */
+.filter{gap:10px;min-height:58px}
+.categoryLogo{width:40px!important;height:40px!important;flex-basis:40px!important;padding:3px;box-sizing:border-box;border:1px solid #d9e8ee;border-radius:50%;background:#fff}
+@media(max-width:700px){.filter{min-height:54px}.categoryLogo{width:34px!important;height:34px!important;flex-basis:34px!important}}
 </style>
 <style>
 html,body {
